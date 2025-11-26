@@ -1,0 +1,12 @@
+# Ignorar entorno virtual
+venv/
+.venv/
+
+# Ignorar logs y basura
+*.log
+basura/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+.DS_Store

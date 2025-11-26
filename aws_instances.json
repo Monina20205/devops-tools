@@ -1,0 +1,7 @@
+{
+  "instances": [
+    {"id": "i-123", "ip": "10.0.0.1", "state": "running"},
+    {"id": "i-456", "ip": "10.0.0.2", "state": "stopped"},
+    {"id": "i-789", "ip": "10.0.0.5", "state": "running"}
+  ]
+}

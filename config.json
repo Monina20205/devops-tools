@@ -1,0 +1,5 @@
+{
+  "app_name": "mi-tienda",
+  "version": "1.0.0",
+  "features_habilitadas": ["login", "pagos"]
+}
